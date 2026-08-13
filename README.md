@@ -1,2 +1,2 @@
-i am new member
+i am a  member
 hello 
